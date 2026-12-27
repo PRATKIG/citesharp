@@ -1,0 +1,27 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "citesharp"
+version = "0.1.0"
+description = "GEO audit tool: score any web page 0-100 for AI search readiness (ChatGPT, Perplexity, Google AI) and get the fixes that matter most. Free Python CLI, no API key."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+keywords = ["geo", "generative-engine-optimization", "ai-search", "seo", "aeo", "audit", "python", "cli"]
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/PRATKIG/citesharp"
+
+[project.scripts]
+citesharp = "citesharp.cli:main"
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
